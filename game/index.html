@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#1d7a52">
+<title>Spellbound Tiles</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header class="topbar">
+    <div class="brand" aria-label="Spellbound Tiles"><span class="mini-tile">S</span><span class="brand-text">Spellbound <em>Tiles</em></span></div>
+    <div class="mode-tag" id="modeTag">Spellbound Run</div>
+    <div class="top-actions">
+      <button class="icon-btn" id="helpBtn" title="How to play" aria-label="How to play">?</button>
+      <button class="icon-btn" id="muteBtn" title="Sound on/off" aria-label="Toggle sound"></button>
+    </div>
+  </header>
+
+  <main class="table">
+    <section class="panel stats" aria-label="Stage">
+      <div class="stage-row">
+        <div class="stage-title">Stage <b id="stageNum">1</b><span id="stageOf">/8</span></div>
+        <div class="total">Run <b id="totalScore">0</b></div>
+      </div>
+      <div class="target">
+        <div class="target-label"><span>Target</span><span><b id="stageScore">0</b> / <span id="targetScore">60</span></span></div>
+        <div class="bar"><div class="fill" id="targetFill"></div></div>
+      </div>
+      <div class="counters">
+        <div class="counter"><span class="counter-label">Words left</span><span class="quills" id="quills"></span></div>
+        <div class="counter"><span class="counter-label">Reshuffles</span><b id="shuffleCount">2</b></div>
+      </div>
+      <div class="chain" id="chainBox">
+        <div class="chain-mult" id="chainMult">x1</div>
+        <div class="chain-info">
+          <div class="chain-title">Chain <span id="chainLinks">0 links</span></div>
+          <div class="chain-next" id="chainNext">Any word starts the chain.</div>
+        </div>
+      </div>
+      <div class="relic-strip" id="relicStrip" aria-label="Relics"></div>
+    </section>
+
+    <section class="board-wrap" id="boardWrap">
+      <div class="board" id="board" role="grid" aria-label="Letter tiles"></div>
+      <svg class="path-layer" id="pathLayer" aria-hidden="true"></svg>
+    </section>
+
+    <section class="panel play" aria-label="Your word">
+      <div class="word-box" id="wordBox">
+        <div class="word" id="wordText"></div>
+        <div class="word-note" id="wordNote">Drag across touching tiles, or type</div>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="submitBtn">Cast <kbd>Enter</kbd></button>
+        <button class="btn" id="clearBtn">Clear <kbd>Esc</kbd></button>
+        <button class="btn gold" id="shuffleBtn">Reshuffle <kbd>Space</kbd></button>
+      </div>
+      <div class="log-head">Spells cast</div>
+      <ol class="log" id="log"></ol>
+    </section>
+  </main>
+
+  <section class="overlay" id="titleScreen" hidden></section>
+  <section class="overlay" id="shopScreen" hidden></section>
+  <section class="overlay" id="endScreen" hidden></section>
+  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+  <div class="popups" id="popups" aria-hidden="true"></div>
+  <p class="sr-only" id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
