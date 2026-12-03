@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "query": "?shot=title&seed=7", "width": 1280, "height": 720, "scale": 1 },
+  { "name": "2-chain.jpg", "query": "?shot=chain&seed=33", "width": 1280, "height": 720, "scale": 1 },
+  { "name": "3-shop.jpg", "query": "?shot=shop&seed=7", "width": 1280, "height": 720, "scale": 1 },
+  { "name": "4-mobile.jpg", "query": "?shot=chain&seed=33", "width": 390, "height": 844, "scale": 1.4, "mobile": true }
+]
